@@ -13,7 +13,7 @@ Live at [leogotardo.com.br](https://leogotardo.com.br)
 - A small interactive terminal between the hero and the work (`help`, `projects`, `cd`, `open`, `contact`…)
 - An original voxel scene in the hero (three.js, lazy-loaded), modelled in code: Athena, a tabby kitten, lying on an office chair at a desk
 - `prefers-reduced-motion` respected: no smooth scroll, stacking or slide transition, and a still voxel scene
-- Deployed on Vercel through nitro's `vercel` preset (`.vercel/output`), with Speed Insights
+- Deployed on Vercel through nitro's `vercel` preset (`.vercel/output`), with Speed Insights and Microsoft Clarity (production builds only, in `src/routes/__root.tsx`)
 
 ## Structure
 

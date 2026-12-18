@@ -88,8 +88,25 @@ export function Contact() {
       <a href={`mailto:contato@leogotardo.com.br?subject=${encodeURIComponent(t("contact.subject"))}`} className="mt-10 inline-block font-mono text-sm text-muted-foreground underline-offset-4 hover:text-primary hover:underline">
         {t("contact.site")}
       </a>
-      <footer className="mt-24 flex justify-between border-t border-border pt-6 font-mono text-xs text-muted-foreground">
-        <span>© 2026 Leonardo Gotardo</span><span>Londrina · BR</span>
+      <footer className="mt-24 border-t border-border pt-6 font-mono text-xs text-muted-foreground">
+        <div className="flex justify-between"><span>© 2026 Leonardo Gotardo</span><span>Londrina · BR</span></div>
+        {/* Clarity's terms require telling visitors it collects usage data through cookies. */}
+        <p className="mt-4 max-w-2xl leading-relaxed">
+          <Trans
+            t={t}
+            i18nKey="contact.privacy"
+            components={{
+              link: (
+                <a
+                  href="https://www.microsoft.com/privacy/privacystatement"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-primary"
+                />
+              ),
+            }}
+          />
+        </p>
       </footer>
     </section>
   );

@@ -26,6 +26,8 @@ function usePathLocale(): Locale {
 }
 
 const OG_IMAGE = `${SITE}/og-image-2026.png`;
+// Microsoft Clarity's official snippet; the project id is public (it ships in every page).
+const CLARITY = `(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zv0x4jx9yu");`;
 const DESCRIPTION =
   "Leonardo Gotardo, software developer in Londrina, Brazil. Backend Python (FastAPI, Flask) and full-stack React/TypeScript, shipping web and mobile apps end to end.";
 const KEYWORDS =
@@ -179,6 +181,8 @@ function RootShell({ children }: { children: ReactNode }) {
           name="google-site-verification"
           content="yBZMYwGP4-yT-0LYC7oPPQU-j8s59r-ABepDJvEjQco"
         />
+        {/* Production only, so dev sessions are not recorded. */}
+        {import.meta.env.PROD && <script dangerouslySetInnerHTML={{ __html: CLARITY }} />}
         <HeadContent />
       </head>
       <body>
